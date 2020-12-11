@@ -56,3 +56,22 @@ gl_FragFacing：bool型，表示是否为属于光栅化生成此片元的对应
 输出变量<br>
 gl_FragColor：当前片元颜色<br>
 gl_FragData：vec4类型的数组。向其写入的信息，供渲染管线的后继过程使用。<br>
+
+## 指定顶点属性
+### 常量顶点属性
+
+```
+void glVertexAttrib1f ( GLuint indx, GLfloat x )
+void glVertexAttrib1fv ( GLuint indx, const GLfloat *values )
+void glVertexAttrib1fv ( GLuint indx, const GLfloat *values )
+void glVertexAttrib2f ( GLuint indx, GLfloat x, GLfloat y )
+void glVertexAttrib2fv ( GLuint indx, const GLfloat *values )
+void glVertexAttrib3f ( GLuint indx, GLfloat x, GLfloat y, GLfloat z )
+void glVertexAttrib3fv ( GLuint indx, const GLfloat *values )
+void glVertexAttrib4f ( GLuint indx, GLfloat x, GLfloat y, GLfloat z, GLfloat w )
+void glVertexAttrib4fv ( GLuint indx, const GLfloat *values )
+```
+### 顶点数组
+```
+void glVertexAttribPointer ( GLuint indx, GLint size, GLenum type, GLboolean normalized, GLsizei stride, const GLvoid *ptr )
+```
